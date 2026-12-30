@@ -71,7 +71,7 @@ footer{text-align:center;padding:25px;color:#9bbacb}
 <div id="leaderboard">Memuat...</div>
 <button class="secondary" id="refresh">Refresh</button>
 </section>
-<section class="card">
+<section class="card hidden" id="adminSection">
 <h2>🔐 PANEL ADMIN</h2>
 <div id="adminLogin">
 <input id="adminEmail" type="email" placeholder="Email admin">
@@ -92,14 +92,28 @@ const ADMIN="27cd7f1a-9550-47d5-84a0-b596b393eb83";
 const db=window.supabase.createClient(URL,KEY);
 const $=id=>document.getElementById(id);
 let region="TGT",order=null,candidates=[];
+const ADMIN_MODE =
+ new URLSearchParams(window.location.search).get("admin")==="1";
 
+$("adminSection").classList.toggle("hidden",!ADMIN_MODE);
 function msg(t){$("message").textContent=t}
 function money(n){return "Rp"+Number(n).toLocaleString("id-ID")}
 
 async function loadCandidates(){
- const {data,error}=await db.from("candidates").select("*").order("sort_order");
- if(error){msg(error.message);return}
- candidates=data||[];showCandidates();
+ const {data,error}=await db.from("candidates").select("*").order("id");
+
+ if(error){
+  $("candidate").innerHTML='<option value="">Gagal memuat sekolah</option>';
+  msg("Error database: "+error.message);
+  return;
+ }
+
+ candidates=data||[];
+ showCandidates();
+
+ if(candidates.length===0){
+  msg("Data sekolah belum tersedia di database.");
+ }
 }
 function showCandidates(){
  $("candidate").innerHTML="";
