@@ -8,28 +8,33 @@
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Arial,sans-serif;background:#061d35;color:white}
-header{text-align:center;padding:30px 16px;background:linear-gradient(140deg,#062747,#087e9d)}
-header img{width:100px;height:100px;object-fit:contain}
-h1{font-size:25px}
-h2{color:#48d9e9}
-main{max-width:760px;margin:auto;padding:18px}
-.card{background:#102f4c;padding:20px;border-radius:16px;margin:16px 0}
-label{display:block;margin:12px 0 6px}
-input,select{width:100%;padding:13px;border:0;border-radius:9px;margin-bottom:10px}
-button{background:#08a9c2;color:white;border:0;padding:13px 18px;border-radius:9px;font-weight:bold;margin:4px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,Arial,sans-serif;background:radial-gradient(circle at top,#123d5c 0,#061a2d 48%,#041321 100%);color:#f4fbff;line-height:1.5}
+header{text-align:center;padding:38px 16px 30px;background:linear-gradient(135deg,#062747,#087e9d 58%,#0a536c);border-bottom:1px solid #2e8296;box-shadow:0 12px 35px #0005}
+header img{width:104px;height:104px;object-fit:contain;filter:drop-shadow(0 5px 12px #0005)}
+h1{font-size:clamp(22px,4vw,30px);letter-spacing:1.2px;margin:12px 0 4px}
+h2{color:#62e4ef;margin-top:0}
+header p{margin:5px;color:#d9f6ff}
+main{max-width:780px;margin:auto;padding:18px}
+.card{background:linear-gradient(145deg,#10334f,#0c2942);border:1px solid #28536c;padding:22px;border-radius:18px;margin:18px 0;box-shadow:0 12px 28px #0003}
+label{display:block;margin:14px 0 6px;font-weight:600;color:#d7edf6}
+input,select{width:100%;padding:14px;border:1px solid #45677d;background:#f5fbff;color:#102c40;border-radius:10px;margin-bottom:10px;font-size:15px}
+button{background:linear-gradient(135deg,#0bb4cb,#078aa8);color:white;border:0;padding:13px 18px;border-radius:10px;font-weight:700;margin:4px;cursor:pointer;transition:transform .15s,filter .15s}
+button:hover{filter:brightness(1.12);transform:translateY(-1px)}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #70e8f2;outline-offset:2px}
 .secondary{background:#34546e}
-.region{display:flex;flex-wrap:wrap}
-.region button{flex:1}
-.active{background:#00c5d8;color:#04253a}
+.region{display:flex;flex-wrap:wrap;gap:6px}
+.region button{flex:1;min-width:90px}
+.active{background:#6ce6ef;color:#04253a}
 .small{font-size:12px;color:#b9d8e7}
-.notice{background:#153e59;padding:12px;border-radius:9px}
-.vote-row{padding:12px;border-bottom:1px solid #34546e}
+.notice{background:#153e59;border:1px solid #2b657f;padding:14px;border-radius:11px}
+.vote-row{padding:13px 4px;border-bottom:1px solid #34546e}
 .bar{height:8px;background:#31516b;border-radius:10px;margin-top:7px}
 .bar span{display:block;height:100%;background:#11c4d6}
 .hidden{display:none}
 #message{white-space:pre-wrap;color:#8eefff}
 footer{text-align:center;padding:25px;color:#9bbacb}
+@media(max-width:520px){main{padding:12px}.card{padding:17px}header{padding-top:28px}.region button{padding:12px 8px}}
 </style>
 </head>
 <body>
@@ -119,7 +124,7 @@ function showCandidates(){
  $("candidate").innerHTML="";
  candidates.filter(x=>x.region===region).forEach(x=>{
   const o=document.createElement("option");
-  o.value=x.id;o.textContent=x.name;$("candidate").append(o);
+  o.value=x.id;o.textContent=x.name+" · "+({TGT:"Tanah Grogot",PABEL:"Paser Belengkong",KUARO:"Kuaro",BS:"Batu Sopang"}[x.region]||x.region);$("candidate").append(o);
  });
 }
 document.querySelectorAll("[data-region]").forEach(b=>b.onclick=()=>{
@@ -163,7 +168,7 @@ async function leaderboard(){
  $("leaderboard").innerHTML="";
  (data||[]).sort((a,b)=>b.total_votes-a.total_votes).forEach((x,i)=>{
   const d=document.createElement("div");d.className="vote-row";
-  d.textContent=(i+1)+". "+x.name+" ("+x.region+") - "+x.total_votes+" suara";
+  d.textContent=(i+1)+". "+x.name+" · "+({TGT:"Tanah Grogot",PABEL:"Paser Belengkong",KUARO:"Kuaro",BS:"Batu Sopang"}[x.region]||x.region)+" - "+x.total_votes+" suara";
   $("leaderboard").append(d);
  });
 }
