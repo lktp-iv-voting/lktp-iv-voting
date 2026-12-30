@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LKTP IV | Official Voting</title>
+<style>
+:root{--navy:#052b5c;--blue:#087fc4;--cyan:#28d5ed;--pale:#eafaff;--ink:#092b50}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#dff8ff,#f7fdff 42%,#eaf7ff)}
+header{background:linear-gradient(125deg,#042957,#087fc4 65%,#20cce5);color:white;padding:22px 18px 34px;border-radius:0 0 28px 28px;position:relative;overflow:hidden}
+header:after{content:"";position:absolute;width:320px;height:320px;border:1px solid #ffffff30;border-radius:50%;right:-90px;top:-170px;box-shadow:0 0 0 28px #ffffff0c,0 0 0 58px #ffffff0c}
+nav{max-width:1080px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:14px;position:relative;z-index:1}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:.4px}.brand img{width:54px;height:54px;object-fit:cover;border-radius:14px;background:white}
+.pill{border:1px solid #ffffff66;padding:8px 12px;border-radius:99px;font-size:12px}
+.hero{max-width:1080px;margin:34px auto 0;position:relative;z-index:1;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center}
+h1{font-size:clamp(34px,6vw,60px);line-height:1.02;margin:12px 0}.hero p{color:#d8f7ff;max-width:560px;line-height:1.6}.hero-logo{width:min(100%,260px);border-radius:28px;justify-self:center;box-shadow:0 18px 50px #001d4b55}
+main{max-width:1080px;margin:26px auto;padding:0 16px 50px}.notice{background:#fff;border:1px solid #c9eefa;border-radius:16px;padding:14px 16px;display:flex;gap:12px;align-items:center;box-shadow:0 8px 24px #0c619012}.price{font-weight:900;color:#087fc4;font-size:22px;white-space:nowrap}
+.section-title{display:flex;justify-content:space-between;align-items:end;gap:12px;margin:30px 0 14px}.section-title h2{margin:0;font-size:24px}.muted{color:#5f7d99;font-size:13px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap}.tab{border:1px solid #b9e4f4;background:#fff;color:#12517e;padding:10px 14px;border-radius:99px;font-weight:750;cursor:pointer}.tab.active{background:#087fc4;color:white;border-color:#087fc4}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.candidate{background:white;border:1px solid #cceaf5;border-radius:17px;padding:16px;box-shadow:0 8px 22px #0c61900b;display:flex;flex-direction:column;gap:12px}.candidate h3{margin:0;font-size:17px}.candidate .region{font-size:11px;color:#6b8aa4;text-transform:uppercase;letter-spacing:1px}.candidate button,.primary{border:0;background:linear-gradient(100deg,#087fc4,#16bfdc);color:white;font-weight:800;padding:11px 14px;border-radius:11px;cursor:pointer}.candidate button:hover,.primary:hover{filter:brightness(1.06)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.panel{background:white;border:1px solid #cceaf5;border-radius:18px;padding:18px;box-shadow:0 8px 22px #0c61900b}.panel h3{margin:0 0 12px}.field{display:flex;flex-direction:column;gap:6px;margin:10px 0}.field input,.field select{padding:12px;border:1px solid #c6e1ed;border-radius:10px;font:inherit;width:100%}.counter{display:flex;align-items:center;gap:12px}.counter button{width:36px;height:36px;border:0;border-radius:10px;background:#e2f7ff;color:#075a8c;font-size:20px;cursor:pointer}.total{font-size:28px;font-weight:900;color:#087fc4}.qris{width:min(100%,310px);display:block;margin:10px auto;border-radius:12px;border:1px solid #ddd}.rank{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-bottom:1px solid #e6f2f7}.rank:last-child{border:0}.empty{padding:18px;border-radius:12px;background:#f1faff;color:#54728a;font-size:13px}
+footer{text-align:center;color:#6b8aa4;font-size:12px;padding:24px}
+@media(max-width:720px){.hero{grid-template-columns:1fr}.hero-logo{width:155px;grid-row:1}.grid{grid-template-columns:repeat(2,1fr)}.two{grid-template-columns:1fr}.pill{display:none}}
+@media(max-width:420px){.grid{grid-template-columns:1fr}.price{font-size:18px}}
+</style>
+</head>
+<body>
+<header>
+<nav><div class="brand"><img src="assets/logo-lktp-iv.jpeg" alt="Logo LKTP IV"><span>LKTP IV<br><small style="font-weight:500;opacity:.8">OFFICIAL VOTING</small></span></div><span class="pill">🌊 ONE VOTE, ONE VOICE</span></nav>
+<div class="hero"><div><span class="pill">MARINE THEME • 2026</span><h1>MAKE YOUR<br>VOICE COUNT.</h1><p>Dukung pilihanmu dalam LKTP IV. Pilih wilayah, tentukan kandidat, dan ikuti perolehan suara melalui papan peringkat.</p></div><img class="hero-logo" src="assets/logo-lktp-iv.jpeg" alt="Maskot dan logo LKTP IV"></div>
+</header>
+<main>
+<div class="notice"><div style="font-size:28px">🐬</div><div><b>Harga voting</b><div class="muted">Setiap Rp1.000 setara dengan 1 suara.</div></div><div class="price" style="margin-left:auto">Rp1.000 / vote</div></div>
+<div class="section-title"><div><h2>Pilih wilayah</h2><div class="muted">27 pilihan dari 4 wilayah</div></div></div>
+<div class="tabs" id="tabs"></div>
+<div class="section-title"><div><h2>Daftar kandidat</h2><div class="muted" id="regionLabel">Tanah Grogot</div></div></div>
+<div class="grid" id="candidates"></div>
+<div class="section-title"><div><h2>Voting & pembayaran</h2><div class="muted">Simulasi alur pemesanan suara</div></div></div>
+<div class="two">
+<section class="panel">
+<h3>Ringkasan pesanan</h3>
+<div class="field"><label for="selected">Kandidat pilihan</label><select id="selected"></select></div>
+<div class="field"><label>Jumlah vote</label><div class="counter"><button id="minus">−</button><strong id="qty">1</strong><button id="plus">+</button></div></div>
+<div class="muted">Total pembayaran</div><div class="total" id="total">Rp1.000</div>
+<p class="muted">Halaman ini masih berupa prototype. Pesanan belum tercatat sebagai suara resmi.</p>
+<button class="primary" style="width:100%" onclick="alert('Prototype: integrasi pembayaran dan verifikasi admin belum diaktifkan. Jangan mengirim pembayaran berdasarkan halaman demo ini.')">Lanjut ke pembayaran (demo)</button>
+</section>
+<section class="panel">
+<h3>Pembayaran QRIS</h3>
+<img class="qris" src="assets/qris.jpeg" alt="QRIS penyelenggara">
+<div class="empty">QRIS ditampilkan sebagai aset referensi. Sebelum website dipublikasikan, pastikan pemilik QRIS menyetujui penggunaannya dan aktifkan verifikasi pembayaran melalui penyedia pembayaran atau admin.</div>
+</section>
+</div>
+<div class="section-title"><div><h2>Live leaderboard</h2><div class="muted">Perolehan suara publik</div></div><span class="pill" style="color:#087fc4;border-color:#b9e4f4">● DEMO</span></div>
+<section class="panel"><div class="empty">Data suara belum terhubung ke database. Peringkat live akan aktif setelah backend, validasi pembayaran, dan panel admin dipasang. Angka demo tidak ditampilkan agar tidak disalahartikan sebagai hasil resmi.</div><div id="leaderboard"></div></section>
+<footer>LKTP IV • Official Voting Concept<br>Website prototype • Tema lautan biru</footer>
+</main>
+<script>
+const data={
+"TGT — Tanah Grogot":["SMP 1","SMP 2","SMP 3","SMP 4","SMP 5","SMP 6","SMP 7","SMP 8","SMP 9","SMP 11","MTSN 1","Bina Islam","Al Ihsan","Trubus","SMP IT"],
+"PABEL — Paser Belengkong":["SMP 1","SMP 2","SMP 5","SMP 3","Bina Iman"],
+"KUARO — Kuaro":["SMP 1","MTSN 3","SMP 2"],
+"BS — Batu Sopang":["SMP 1","SMP 2","SMP 3","SMP 4"]
+};
+let region=Object.keys(data)[0],qty=1;
+const tabs=document.getElementById('tabs'),cards=document.getElementById('candidates'),sel=document.getElementById('selected');
+function render(){
+tabs.innerHTML='';Object.keys(data).forEach(r=>{let b=document.createElement('button');b.className='tab'+(r===region?' active':'');b.textContent=r.split(' — ')[0];b.onclick=()=>{region=r;render()};tabs.append(b)});
+document.getElementById('regionLabel').textContent=region.split(' — ')[1];
+cards.innerHTML='';data[region].forEach(name=>{let d=document.createElement('article');d.className='candidate';d.innerHTML=`<span class="region">${region.split(' — ')[1]}</span><h3>${name}</h3><button>Pilih kandidat</button>`;d.querySelector('button').onclick=()=>{sel.value=region+'|'+name;document.getElementById('selected').scrollIntoView({behavior:'smooth',block:'center'});update()};cards.append(d)});
+let old=sel.value;sel.innerHTML='';Object.entries(data).forEach(([r,names])=>names.forEach(n=>{let o=document.createElement('option');o.value=r+'|'+n;o.textContent=r.split(' — ')[0]+' / '+n;sel.append(o)}));if(old)sel.value=old;update();
+}
+function update(){document.getElementById('qty').textContent=qty;document.getElementById('total').textContent=new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(qty*1000)}
+document.getElementById('plus').onclick=()=>{qty=Math.min(1000,qty+1);update()};document.getElementById('minus').onclick=()=>{qty=Math.max(1,qty-1);update()};sel.onchange=update;render();
+</script>
+</body></html>
